@@ -6,7 +6,7 @@ Olá! Meu nome é Cleiton e sou desenvolvedor Android Nativo com mais de 5 anos 
 
 No ano seguinte, iniciei minha atuação profissional na Inmetrics, onde prestei serviços ao Banco Santander por quase 4 anos. Durante esse período, trabalhei com correção de bugs, refatoração de código e documentação de procedimentos.
 
-Atualmente estou trabalhando pela empresa Hexagon prestando serviço no app utilizado pela Compania de Engenharia de Transito da cidade de São Paulo (CET) no desenvolvimento e manutenção. 
+Atualmente estou trabalhando pela empresa Octave prestando serviço  no desenvolvimento e manutenção das aplicações mobile usada pelos seus clientes. 
 
 Refiz o meu projeto Afim De Feira e  agora  ele esta disponível na playstore para ajudar as pessoas da cidade de São Paulo e região Metropolitana a encontrar as feiras livres mais próximas.
 
